@@ -1,0 +1,62 @@
+.comment-card {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+  transition: all 0.3s;
+}
+
+.comment-card:hover {
+  box-shadow: var(--shadow);
+}
+
+.comment-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.comment-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.comment-info {
+  flex: 1;
+}
+
+.comment-info h4 {
+  font-size: 16px;
+  margin-bottom: 4px;
+  color: var(--text);
+}
+
+.comment-info span {
+  font-size: 13px;
+  color: var(--text-light);
+}
+
+.btn-delete-comment {
+  background: var(--error);
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-delete-comment:hover {
+  background: #dc2626;
+}
+
+.comment-text {
+  color: var(--text);
+  line-height: 1.6;
+  padding-left: 52px;
+}
